@@ -8,3 +8,12 @@ wheels/
 
 # Virtual environments
 .venv
+
+# VS Code settings
+.vscode/
+
+# Github
+.github/
+
+#pytest cache
+.pytest_cache/
